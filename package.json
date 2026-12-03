@@ -1,0 +1,14 @@
+{
+  "name": "api-automation-test",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.3.0"
+  }
+}
