@@ -1,6 +1,6 @@
 # API automation tests
 
-This project uses Cucumber to test the posts API at
+project uses Cucumber to test the posts API at
 `https://dummy-json.mock.beeceptor.com/posts`.
 
 ## Run
