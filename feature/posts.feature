@@ -3,7 +3,7 @@ Feature: Posts API
   I want to retrieve posts
   So that I can verify the returned post data
 
-  Scenario: Get the Artificial Intelligence post-GET
+Scenario: Get the Artificial Intelligence post-GET
     Given the API base url is configured
     When I send a "GET" request to "/objects"
     Then the response status should be 200
