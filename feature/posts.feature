@@ -16,7 +16,7 @@ Scenario: Get the Artificial Intelligence post-POST
 
 Scenario: Get the Artificial Intelligence post-401
     Given the API base url is configured
-    When I send a "POST" request to "/objects123"
+    When user send a "POST" request to "/objects123"
     Then the response status should be 401
     And the response body should contain "message" with value "Unauthorized path"
 

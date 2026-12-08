@@ -1,21 +1,5 @@
 const assert = require('node:assert/strict');
-const { Given, When, Then } = require('@cucumber/cucumber');
-
-const DEFAULT_API_BASE_URL = 'https://api.restful-api.dev';
-
-Given('the API base url is configured', function () {
-  this.apiBaseUrl = process.env.API_BASE_URL || DEFAULT_API_BASE_URL;
-});
-
-When('I send a {string} request to {string}', async function (method, path) {
-  const url = new URL(path, `${this.apiBaseUrl.replace(/\/+$/, '')}/`);
-  this.response = await fetch(url, { method });
-  this.responseBody = await this.response.json();
-});
-
-Then('the response status should be {int}', function (status) {
-  assert.equal(this.response.status, status);
-});
+const { Then } = require('@cucumber/cucumber');
 
 Then(
   'the response body should contain {string} with value {string}',
